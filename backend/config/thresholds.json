@@ -1,0 +1,84 @@
+{
+  "default": {
+    "PD_DD": {
+      "positive_max": 3.0,
+      "negative_min": 8.0,
+      "description": "Price-to-Book: lower is better"
+    },
+    "F_K": {
+      "positive_max": 10.0,
+      "negative_min": 25.0,
+      "description": "P/E: lower is better"
+    },
+    "FD_FAVOK": {
+      "positive_max": 8.0,
+      "negative_min": 15.0,
+      "description": "EV/EBITDA: lower is better"
+    },
+    "PD_NPK": {
+      "positive_max": 10.0,
+      "negative_min": 25.0,
+      "description": "P/FCF: lower is better"
+    },
+    "FD_NS": {
+      "positive_max": 2.0,
+      "negative_min": 5.0,
+      "description": "EV/Sales: lower is better"
+    },
+    "NPK_PD": {
+      "positive_min": 0.08,
+      "negative_max": 0.03,
+      "description": "FCF Yield: higher is better"
+    },
+    "OZKAYNAK_KAR": {
+      "positive_min": 0.15,
+      "negative_max": 0.05,
+      "description": "ROE: higher is better"
+    },
+    "NET_BORC_FAVOK": {
+      "positive_max": 1.5,
+      "negative_min": 4.0,
+      "description": "Net Debt/EBITDA: lower is better"
+    },
+    "EFK": {
+      "positive_min": 0.40,
+      "negative_max": 0.20,
+      "description": "Equity ratio: higher is better"
+    },
+    "HBK_GROWTH": {
+      "positive_min": 0.10,
+      "negative_max": -0.05,
+      "description": "EPS growth: higher is better"
+    },
+    "NET_SALES_GROWTH": {
+      "positive_min": 0.10,
+      "negative_max": 0.0,
+      "description": "Revenue growth: higher is better"
+    },
+    "EBITDA_MARGIN": {
+      "positive_min": 0.20,
+      "negative_max": 0.08,
+      "description": "EBITDA margin: higher is better"
+    },
+    "NET_MARGIN": {
+      "positive_min": 0.10,
+      "negative_max": 0.02,
+      "description": "Net margin: higher is better"
+    },
+    "ASSET_TURNOVER": {
+      "positive_min": 0.80,
+      "negative_max": 0.30,
+      "description": "Asset turnover: higher is better"
+    },
+    "CURRENT_RATIO": {
+      "positive_min": 1.5,
+      "negative_max": 0.8,
+      "description": "Current ratio: higher is better"
+    },
+    "DEBT_TO_EQUITY": {
+      "positive_max": 1.0,
+      "negative_min": 3.0,
+      "description": "D/E: lower is better"
+    }
+  }
+}
